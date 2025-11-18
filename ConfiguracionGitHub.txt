@@ -1,0 +1,43 @@
+# ============================
+# Configuración de Git
+# ============================
+
+# Configurar usuario local (solo para este repositorio)
+git config user.name "KevinCruzBasantes"
+git config user.email "kicruz@uce.edu.ec"
+
+# Si prefieres configurar globalmente (para todos los repositorios)
+# git config --global user.name "KevinCruzBasantes"
+# git config --global user.email "kicruz@uce.edu.ec"
+
+# ============================
+# Inicializar repositorio local (si no existe)
+# ============================
+git init
+
+# ============================
+# Clonar un repositorio existente
+# ============================
+# Cambia la URL por la de tu repositorio
+git clone https://github.com/KevinCruzBasantes/Cantenido_PW.git
+
+# ============================
+# Agregar archivos al repositorio
+# ============================
+git add .
+
+# Crear commit
+git commit -m "Mensaje de commit"
+
+# ============================
+# Conectar con el repositorio remoto (solo si no usaste clone)
+# ============================
+git remote add origin https://github.com/KevinCruzBasantes/Cantenido_PW.git
+
+# Cambiar nombre de la rama principal a main
+git branch -M main
+
+# ============================
+# Subir archivos al repositorio remoto
+# ============================
+git push -u origin main
